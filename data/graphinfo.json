@@ -1,4 +1,24 @@
 [
+ {
+    "id": "cc-main-2026-aug-sep-oct",
+    "crawls": [
+        "CC-MAIN-2026-34",
+        "CC-MAIN-2026-39",
+        "CC-MAIN-2026-43"
+    ],
+    "index": "https://data.commoncrawl.org/projects/hyperlinkgraph/cc-main-2026-aug-sep-oct/index.html",
+    "location": "s3://commoncrawl/projects/hyperlinkgraph/cc-main-2026-aug-sep-oct/",
+    "stats": {
+      "host": {
+        "nodes": 242809947,
+        "arcs": 2359390095
+      },
+      "domain": {
+        "nodes": 134979706,
+        "arcs": 1817202146
+      }
+    }
+  },
   {
     "id": "cc-main-2026-jul-aug-sep",
     "crawls": [
